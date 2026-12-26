@@ -40,22 +40,22 @@ Sunday                   3005 commits        ███████░░░░�
 🕑︎ Time Zone: Europe/Rome
 
 💬 Programming Languages: 
-Markdown                 1 hr 29 mins        ████████████░░░░░░░░░░░░░   49.67 % 
-TOML                     31 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.22 % 
-Image (svg)              25 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.34 % 
-CSS                      22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.44 % 
-Python                   7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 % 
+Markdown                 35 mins             ███████░░░░░░░░░░░░░░░░░░   28.77 % 
+TOML                     31 mins             ██████░░░░░░░░░░░░░░░░░░░   25.23 % 
+Image (svg)              25 mins             █████░░░░░░░░░░░░░░░░░░░░   21.01 % 
+CSS                      22 mins             █████░░░░░░░░░░░░░░░░░░░░   18.22 % 
+Python                   7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.45 % 
 
 🔥 Editors: 
-Claude Code              2 hrs 59 mins       █████████████████████████   99.88 % 
-VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
+Claude Code              2 hrs 2 mins        █████████████████████████   99.83 % 
+VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
 
 💻 Operating System: 
-Mac                      3 hrs               █████████████████████████   100.00 % 
+Mac                      2 hrs 2 mins        █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 25/12/2026 00:23:34 UTC
+ Last Updated on 26/12/2026 00:22:26 UTC
 <!--END_SECTION:waka-->
 
 
