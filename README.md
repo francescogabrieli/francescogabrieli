@@ -40,22 +40,20 @@ Sunday                   3005 commits        ███████░░░░�
 🕑︎ Time Zone: Europe/Rome
 
 💬 Programming Languages: 
-Markdown                 35 mins             ███████░░░░░░░░░░░░░░░░░░   28.77 % 
-TOML                     31 mins             ██████░░░░░░░░░░░░░░░░░░░   25.23 % 
-Image (svg)              25 mins             █████░░░░░░░░░░░░░░░░░░░░   21.01 % 
-CSS                      22 mins             █████░░░░░░░░░░░░░░░░░░░░   18.22 % 
-Python                   7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.45 % 
+Image (svg)              25 mins             ████████████░░░░░░░░░░░░░   46.76 % 
+CSS                      22 mins             ██████████░░░░░░░░░░░░░░░   40.55 % 
+Python                   7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.69 % 
 
 🔥 Editors: 
-Claude Code              2 hrs 2 mins        █████████████████████████   99.83 % 
-VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+Claude Code              55 mins             █████████████████████████   99.62 % 
+VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
 
 💻 Operating System: 
-Mac                      2 hrs 2 mins        █████████████████████████   100.00 % 
+Mac                      55 mins             █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 26/12/2026 00:22:26 UTC
+ Last Updated on 27/12/2026 00:24:16 UTC
 <!--END_SECTION:waka-->
 
 
