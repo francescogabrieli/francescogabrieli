@@ -40,20 +40,17 @@ Sunday                   3005 commits        ███████░░░░�
 🕑︎ Time Zone: Europe/Rome
 
 💬 Programming Languages: 
-Image (svg)              25 mins             ████████████░░░░░░░░░░░░░   46.76 % 
-CSS                      22 mins             ██████████░░░░░░░░░░░░░░░   40.55 % 
-Python                   7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.69 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Claude Code              55 mins             █████████████████████████   99.62 % 
-VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Mac                      55 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 
- Last Updated on 27/12/2026 00:24:16 UTC
+ Last Updated on 28/12/2026 00:24:47 UTC
 <!--END_SECTION:waka-->
 
 
