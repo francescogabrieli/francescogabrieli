@@ -1,70 +1,8 @@
-# 👋 Hi, I'm Francesco Gabrieli!
+### I build products people find useful.
 
-🎓 Master's student in Computer Engineering (AI & Data Analytics) at Politecnico di Torino.  
+Software engineer with an M.Sc. in Computer Engineering (AI & Data Analytics) from Politecnico di Torino.
 
----
+<!-- Drawn by scripts/build_profile.py. Keep the tiles on one line: a space between them breaks the grid. -->
+<p><a href="https://github.com/francescogabrieli/Spectra"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/spectra-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/spectra-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/spectra-wide-dark.svg"><img src="assets/profile/spectra-wide-light.svg" alt="Spectra: personal finance from your bank exports, kept on your computer."></picture></a><a href="https://github.com/francescogabrieli/forecast_anything"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/forecast-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/forecast-narrow-light.svg"><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/profile/forecast-row-dark.svg"><source media="(max-width: 1279px)" srcset="assets/profile/forecast-row-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/forecast-wide-dark.svg"><img src="assets/profile/forecast-wide-light.svg" alt="Forecast Anything: forecasts from your AI assistant, scored later."></picture></a><a href="https://github.com/francescogabrieli/opendiff"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/opendiff-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/opendiff-narrow-light.svg"><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/profile/opendiff-row-dark.svg"><source media="(max-width: 1279px)" srcset="assets/profile/opendiff-row-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/opendiff-wide-dark.svg"><img src="assets/profile/opendiff-wide-light.svg" alt="OpenDiff: guided reviews for code a coding agent wrote."></picture></a><a href="https://github.com/francescogabrieli/agents_oversight_engine"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/oversight-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/oversight-narrow-light.svg"><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/profile/oversight-row-dark.svg"><source media="(max-width: 1279px)" srcset="assets/profile/oversight-row-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/oversight-wide-dark.svg"><img src="assets/profile/oversight-wide-light.svg" alt="Human oversight, my M.Sc. thesis: risky agent actions wait for a person to approve."></picture></a><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/activity-narrow-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/activity-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/activity-wide-dark.svg"><img src="assets/profile/activity-wide-light.svg" alt="Coding activity: hours from WakaTime, commits by weekday and hour, and contributions over the last 12 months."></picture></p>
 
-## 🕒 Coding Activity
-
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-409%20hrs%2056%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-162%20hrs%2031%20mins-blue?style=flat)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.59%20million%20lines%20of%20code-blue?style=flat)
-
-**I'm a Night 🦉** 
-
-```text
-🌞 Morning                1181 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.07 % 
-🌆 Daytime                3801 commits        █████████░░░░░░░░░░░░░░░░   35.62 % 
-🌃 Evening                5050 commits        ████████████░░░░░░░░░░░░░   47.32 % 
-🌙 Night                  639 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
-```
-📅 **I'm Most Productive on Sunday** 
-
-```text
-Monday                   1990 commits        █████░░░░░░░░░░░░░░░░░░░░   18.65 % 
-Tuesday                  2009 commits        █████░░░░░░░░░░░░░░░░░░░░   18.83 % 
-Wednesday                1158 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.85 % 
-Thursday                 1011 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.47 % 
-Friday                   479 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.49 % 
-Saturday                 1015 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.51 % 
-Sunday                   3009 commits        ███████░░░░░░░░░░░░░░░░░░   28.20 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Europe/Rome
-
-💬 Programming Languages: 
-Python                   35 mins             ███████████████░░░░░░░░░░   58.90 % 
-Markdown                 20 mins             ████████░░░░░░░░░░░░░░░░░   33.60 % 
-YAML                     2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.45 % 
-JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
-Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
-
-🔥 Editors: 
-Claude Code              1 hr                █████████████████████████   100.00 % 
-
-💻 Operating System: 
-Mac                      1 hr                █████████████████████████   100.00 % 
-```
-
-
- Last Updated on 31/12/2026 00:23:04 UTC
-<!--END_SECTION:waka-->
-
-
----
-
-
-
-🔗 **Find me on:**  
-💼 [LinkedIn](https://www.linkedin.com/in/francesco-gabrieli)  
-📬 francesco.gabrieli.fg@gmail.com  
-
-
-
+[LinkedIn](https://www.linkedin.com/in/francesco-gabrieli) · [Email](mailto:francesco.gabrieli.fg@gmail.com)
